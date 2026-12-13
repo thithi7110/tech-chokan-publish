@@ -1,7 +1,7 @@
 // YouTube Studio のアップロード画面（.../videos/upload?d=ud）で javascript_tool から実行する。
 // latest ブランチの video.mp4 をファイル欄にセットし、タイトルと概要欄を入れる。
 (async () => {
-  const base = 'https://raw.githubusercontent.com/thithi7110/tech-chokan-videos/latest/';
+  const base = 'https://raw.githubusercontent.com/thithi7110/tech-chokan-publish/latest/';
   const get = p => fetch(base + p, {cache: 'no-store'});
   const blob = await (await get('video.mp4')).blob();
   const date = (await (await get('DATE')).text()).trim();
